@@ -27,6 +27,38 @@ export const navGroups = [
       { to: '/tarefas',          label: 'Agenda & Tarefas',     icon: CheckSquare },
     ]
   },
+  // 💰 Financeiro
+  {
+    label: '💰 Financeiro',
+    emoji: '💰',
+    items: [
+      { to: '/financeiro',    label: 'Receitas & Despesas',        icon: CreditCard },
+      { to: '/plano-contas',  label: 'Orçamento & Plano de Contas',icon: Target },
+      { to: '/boletos',       label: 'Boletos & Fundos',           icon: FileText },
+      { to: '/inadimplencia', label: 'Inadimplência & Jurídico',   icon: Scale },
+      { to: '/locacao',       label: 'Locações',                   icon: Building },
+      { to: '/calculadora',   label: 'Calculadoras',               icon: Calculator },
+    ]
+  },
+  // 📊 Relatórios
+  {
+    label: '📊 Relatórios',
+    emoji: '📊',
+    items: [
+      { to: '/relatorios',    label: 'Relatórios',               icon: FileText },
+    ]
+  },
+  // 👨‍💼 RH
+  {
+    label: '👨‍💼 RH & Equipe',
+    emoji: '👨‍💼',
+    items: [
+      { to: '/rh',            label: 'Funcionários',             icon: UserCog },
+      { to: '/ponto',         label: 'Ponto Eletrônico',         icon: Clock },
+      { to: '/recrutamento',  label: 'Recrutamento',             icon: Users },
+      { to: '/financeiro',    label: 'Receitas & Despesas',      icon: CreditCard },
+    ]
+  },
   // 👥 Pessoas
   {
     label: '👥 Pessoas',
@@ -74,19 +106,6 @@ export const navGroups = [
       { to: '/seguro',        label: 'Seguros',                icon: Shield },
     ]
   },
-  // 💰 Financeiro
-  {
-    label: '💰 Financeiro',
-    emoji: '💰',
-    items: [
-      { to: '/financeiro',    label: 'Receitas & Despesas',        icon: CreditCard },
-      { to: '/plano-contas',  label: 'Orçamento & Plano de Contas',icon: Target },
-      { to: '/boletos',       label: 'Boletos & Fundos',           icon: FileText },
-      { to: '/inadimplencia', label: 'Inadimplência & Jurídico',   icon: Scale },
-      { to: '/locacao',       label: 'Locações',                   icon: Building },
-      { to: '/calculadora',   label: 'Calculadoras',               icon: Calculator },
-    ]
-  },
   // 🔧 Operação
   {
     label: '🔧 Operação',
@@ -109,25 +128,6 @@ export const navGroups = [
       { to: '/prestadores',   label: 'Fornecedores',             icon: Briefcase },
       { to: '/cotacoes',      label: 'Cotações & Comparativos',  icon: FileSpreadsheet },
       { to: '/contratos',     label: 'Contratos',                icon: FileSignature },
-    ]
-  },
-  // 👨‍💼 RH
-  {
-    label: '👨‍💼 RH & Equipe',
-    emoji: '👨‍💼',
-    items: [
-      { to: '/rh',            label: 'Funcionários',             icon: UserCog },
-      { to: '/ponto',         label: 'Ponto Eletrônico',         icon: Clock },
-      { to: '/recrutamento',  label: 'Recrutamento',             icon: Users },
-      { to: '/financeiro',    label: 'Receitas & Despesas',      icon: CreditCard },
-    ]
-  },
-  // 📊 Relatórios
-  {
-    label: '📊 Relatórios',
-    emoji: '📊',
-    items: [
-      { to: '/relatorios',    label: 'Relatórios',               icon: FileText },
     ]
   },
 ]
@@ -201,6 +201,25 @@ export function getFilteredNavGroups(user) {
         ]
       },
       {
+        label: '💰 Financeiro & Cotações',
+        emoji: '💰',
+        items: [
+          { to: '/financeiro',    label: 'Receitas & Despesas',        icon: CreditCard },
+          { to: '/plano-contas',  label: 'Orçamento & Plano de Contas', icon: Target },
+          { to: '/boletos',       label: 'Boletos & Cobrança',         icon: FileText },
+          { to: '/inadimplencia', label: 'Inadimplência & Jurídico',   icon: Scale },
+          { to: '/cotacoes',      label: 'Cotações & Comparativos',    icon: FileSpreadsheet },
+          { to: '/notas-fiscais', label: 'Notas Fiscais',              icon: Receipt },
+        ]
+      },
+      {
+        label: '📊 Relatórios',
+        emoji: '📊',
+        items: [
+          { to: '/relatorios',   label: 'Relatórios & Prestação', icon: FileText },
+        ]
+      },
+      {
         label: '👥 Pessoas & Comunicação',
         emoji: '👥',
         items: [
@@ -218,18 +237,6 @@ export function getFilteredNavGroups(user) {
         emoji: '🌱',
         items: [
           { to: '/recicla',      label: 'Recicla +',             icon: Recycle },
-        ]
-      },
-      {
-        label: '💰 Financeiro & Cotações',
-        emoji: '💰',
-        items: [
-          { to: '/financeiro',    label: 'Receitas & Despesas',        icon: CreditCard },
-          { to: '/plano-contas',  label: 'Orçamento & Plano de Contas', icon: Target },
-          { to: '/boletos',       label: 'Boletos & Cobrança',         icon: FileText },
-          { to: '/inadimplencia', label: 'Inadimplência & Jurídico',   icon: Scale },
-          { to: '/cotacoes',      label: 'Cotações & Comparativos',    icon: FileSpreadsheet },
-          { to: '/notas-fiscais', label: 'Notas Fiscais',              icon: Receipt },
         ]
       },
       {
@@ -255,7 +262,6 @@ export function getFilteredNavGroups(user) {
           { to: '/eventos',      label: 'Eventos & Check-in',    icon: CalendarCheck },
           { to: '/documentos',   label: 'Documentos do Condomínio', icon: FolderOpen },
           { to: '/regime',       label: 'Regimentos Internos',   icon: BookOpen },
-          { to: '/relatorios',   label: 'Relatórios & Prestação', icon: FileText },
         ]
       }
     ]
