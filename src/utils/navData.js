@@ -33,6 +33,7 @@ export const navGroups = [
     emoji: '💰',
     items: [
       { to: '/financeiro',    label: 'Receitas & Despesas',        icon: CreditCard },
+      { to: '/manutencoes',   label: 'Manutenção & Suprimentos',  icon: Wrench },
       { to: '/plano-contas',  label: 'Orçamento & Plano de Contas',icon: Target },
       { to: '/boletos',       label: 'Boletos & Fundos',           icon: FileText },
       { to: '/inadimplencia', label: 'Inadimplência & Jurídico',   icon: Scale },
@@ -112,7 +113,6 @@ export const navGroups = [
     emoji: '🔧',
     items: [
       { to: '/reservas',      label: 'Reservas',                 icon: Reservas },
-      { to: '/manutencoes',   label: 'Manutenção & Suprimentos',  icon: Wrench },
       { to: '/portaria',      label: 'Portaria & Rondas',        icon: DoorOpen },
       { to: '/encomendas',    label: 'Encomendas',               icon: Package },
       { to: '/visitantes',    label: 'Visitantes',               icon: QrCode },
@@ -205,6 +205,7 @@ export function getFilteredNavGroups(user) {
         emoji: '💰',
         items: [
           { to: '/financeiro',    label: 'Receitas & Despesas',        icon: CreditCard },
+          { to: '/manutencoes',   label: 'Manutenção & Suprimentos',  icon: Wrench },
           { to: '/plano-contas',  label: 'Orçamento & Plano de Contas', icon: Target },
           { to: '/boletos',       label: 'Boletos & Cobrança',         icon: FileText },
           { to: '/inadimplencia', label: 'Inadimplência & Jurídico',   icon: Scale },
@@ -243,7 +244,6 @@ export function getFilteredNavGroups(user) {
         label: '🔧 Operação & Contratos',
         emoji: '🔧',
         items: [
-          { to: '/manutencoes',   label: 'Manutenção & Suprimentos',  icon: Wrench },
           { to: '/contratos',     label: 'Contratos & Prestadores',   icon: FileSignature },
           { to: '/seguro',        label: 'Seguros',                   icon: Shield },
           { to: '/reservas',      label: 'Reservas de Áreas',         icon: Reservas },
